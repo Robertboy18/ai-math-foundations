@@ -1633,7 +1633,7 @@ The newer miniCTX release: theorems from real projects added after the models’
 
 ### Lean4Commit0
 
-Implement and verify 108 Lean libraries from scratch.
+Implement and verify 108 Lean libraries from scratch in [Lean4Commit0](https://github.com/Lizn-zn/Lean4Commit0).
 
 | System | Weights | Score (%) | Solved | pass@k | Max tokens per attempt | Method | Checked | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
